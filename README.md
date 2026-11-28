@@ -57,6 +57,10 @@ Student_Performance_Prediction/
 ├── requirements.txt
 └── README.md
 ```
+## 📸 Project Screenshot
+
+![Student Performance Prediction App](student_prediction_app.png)
+
 ## 🚀 Live Demo
 
 [Click here to use Student Performance Prediction App](https://student-performance-prediction-ogna2macjun7nmrfrk862n.streamlit.app/)
